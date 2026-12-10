@@ -1,6 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+// * Sliding Window
 class Solution
 {
 public:
